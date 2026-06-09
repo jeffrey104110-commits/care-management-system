@@ -1,0 +1,18 @@
+### 1. 測試登入成功 (管理員)
+POST http://localhost:8080/api/auth/login
+Content-Type: application/json
+
+{
+  "username": "admin01",
+  "password": "admin123"
+}
+
+### 2. 測試密碼錯誤
+POST http://localhost:8080/api/auth/login
+Content-Type: application/json
+
+{
+  "username": "admin01",
+  "password": "wrongpassword"
+}
+
